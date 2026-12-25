@@ -8,7 +8,7 @@ Cloud operations engineer at an AWS Partner MSP: about 20 customer AWS accounts,
 
 **[devops-portfolio →](https://github.com/tommmdl/devops-portfolio)**
 
-21 labs built around one notes application with an API and PostgreSQL: containers, CI/CD, Kubernetes, GitOps, observability, backup, disaster recovery, failover and chaos engineering. Each lab has code, setup and cleanup steps, and JSON test reports. Failed runs and open questions stay in the record.
+22 labs cover delivery, observability and recovery. Most follow a notes API and PostgreSQL from containers to Kubernetes, GitOps, failover and chaos experiments. A separate Firecracker track covers microVMs. Each lab has code, setup and cleanup steps, and JSON test reports. Failed runs and open questions stay in the record.
 
 [Architecture](https://github.com/tommmdl/devops-portfolio/blob/main/docs/architecture.en.md) · [Study order](https://github.com/tommmdl/devops-portfolio/blob/main/docs/study-guide.en.md) · [Results and evidence](https://github.com/tommmdl/devops-portfolio/blob/main/docs/results.en.md)
 
@@ -30,7 +30,7 @@ The environments run on Docker/WSL and local kind clusters that share one host, 
 - [AWS cost forecasting with a Transformer](https://github.com/tommmdl/aws-cost-transformer-forecast): an encoder-only Transformer written from scratch in PyTorch, served with FastAPI, trained on synthetic AWS cost series.
 - [RAG on AWS](https://github.com/tommmdl/rag-mlops-aws): Bedrock embeddings and generation, OpenSearch kNN, Lambda and Terraform.
 - [Model serving](https://github.com/tommmdl/mlops-serving-platform): an Isolation Forest behind FastAPI, with Docker, Kubernetes manifests and CI.
-- [Metrics over MCP](https://github.com/tommmdl/mcp-metrics-lab): an MCP server that lets an agent run allowlisted PromQL queries against Mimir and read Prometheus alerts.
+- [Metrics over MCP](https://github.com/tommmdl/mcp-metrics-lab/blob/main/README.en.md): an agent reads Prometheus alerts and queries Mimir through an allowlist. The [live test](https://github.com/tommmdl/mcp-metrics-lab/blob/main/scripts/live_test.py) checks tenant isolation at the tool boundary and backend errors.
 
 ## Open source
 

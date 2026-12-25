@@ -8,7 +8,7 @@ Trabalho com operação de nuvem em um AWS Partner MSP: cerca de 20 contas AWS d
 
 **[devops-portfolio →](https://github.com/tommmdl/devops-portfolio/blob/main/README.pt-BR.md)**
 
-21 labs em torno de uma aplicação de notas com API e PostgreSQL: containers, CI/CD, Kubernetes, GitOps, observabilidade, backup, disaster recovery, failover e chaos engineering. Cada lab tem código, passos de instalação e limpeza e relatórios de teste em JSON. As execuções que falharam e as perguntas em aberto continuam registradas.
+22 labs cobrem entrega, observabilidade e recuperação. A maioria acompanha uma API de notas com PostgreSQL desde os containers até Kubernetes, GitOps, failover e experimentos de caos. Uma trilha independente explora microVMs com Firecracker. Cada lab tem código, passos de instalação e limpeza e relatórios de teste em JSON. As execuções que falharam e as perguntas em aberto continuam registradas.
 
 [Arquitetura geral](https://github.com/tommmdl/devops-portfolio/blob/main/docs/architecture.md) · [Ordem de estudo](https://github.com/tommmdl/devops-portfolio/blob/main/docs/study-guide.md) · [Resultados e evidências](https://github.com/tommmdl/devops-portfolio/blob/main/docs/results.md)
 
@@ -30,7 +30,7 @@ Os ambientes usam Docker/WSL e clusters kind locais no mesmo host, então os res
 - [Previsão de custo AWS com Transformer](https://github.com/tommmdl/aws-cost-transformer-forecast): Transformer encoder-only escrito do zero em PyTorch, servido com FastAPI e treinado com séries sintéticas de custo AWS.
 - [RAG na AWS](https://github.com/tommmdl/rag-mlops-aws): embeddings e geração no Bedrock, kNN no OpenSearch, Lambda e Terraform.
 - [Serving de modelo](https://github.com/tommmdl/mlops-serving-platform): Isolation Forest atrás de FastAPI, com Docker, manifests Kubernetes e CI.
-- [Métricas por MCP](https://github.com/tommmdl/mcp-metrics-lab): servidor MCP que permite a um agente rodar consultas PromQL de uma allowlist no Mimir e ler os alertas do Prometheus.
+- [Métricas por MCP](https://github.com/tommmdl/mcp-metrics-lab): um agente lê alertas do Prometheus e consulta o Mimir com uma lista de consultas permitidas. O [teste de integração](https://github.com/tommmdl/mcp-metrics-lab/blob/main/scripts/live_test.py) verifica a rejeição de troca de tenant e o tratamento de erros do backend.
 
 ## Open source
 
